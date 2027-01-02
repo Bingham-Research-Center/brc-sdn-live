@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BRC Snow Depth Network: live readings</title>
+<link rel="stylesheet" href="live.css">
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <h1>BRC Snow Depth Network</h1>
+    <p class="sub">Live readings sent by LoRa radio to the Bingham Research Center.</p>
+  </div>
+  <p id="base" class="sub">Loading the readings</p>
+</header>
+<p class="notice">Testing. These readings have not been checked against a ruler yet.</p>
+<p id="error" class="notice bad" hidden></p>
+<section id="cards" class="cards" aria-label="Stations"></section>
+<div id="stations"></div>
+<footer class="sub">Stations report every 15 minutes, and this page checks for new readings every minute. Times are Mountain Time.</footer>
+</main>
+<script src="live.js" defer></script>
+</body>
+</html>
